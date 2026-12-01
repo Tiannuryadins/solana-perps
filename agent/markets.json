@@ -1,0 +1,37 @@
+[
+  {
+    "marketId": 53818816772440,
+    "marketPda": "5TpwGxgdYdWWcDHyJvcru3fHamAzXGpfgVTaJSJbmuvA",
+    "symbol": "SOL",
+    "spot": 72.07,
+    "spotSource": "coingecko",
+    "spotAt": "2026-12-01T01:22:48.426Z",
+    "strike": 75,
+    "prob": 0.316,
+    "initialPriceBps": 3157,
+    "name": "SOL closes above $75 on 2026-12-05?",
+    "durationSecs": 416155,
+    "endTs": 1796504400,
+    "depositUsdc": 50,
+    "createSig": "284z9guHCVugjk5yxbCVNseRstLnHbcUsJWTgsgHtvckEdKLHgbzY2SQDQBfZY2MX54WhKSFQaEjafbdQiW46bLU",
+    "recovered": true,
+    "recoveredAt": "2026-12-01T01:24:05.346Z"
+  },
+  {
+    "marketId": 59248247624666,
+    "marketPda": "8hsWZifFAn1uZ5s9mdbrah8cyikRN5ZNcEidJnUZcL3Y",
+    "symbol": "BTC",
+    "spot": 59342,
+    "spotSource": "coingecko",
+    "spotAt": "2026-12-01T01:24:25.179Z",
+    "strike": 60000,
+    "prob": 0.4228930406424059,
+    "initialPriceBps": 4229,
+    "name": "BTC closes above $60,000 on 2026-12-05?",
+    "durationSecs": 416135,
+    "endTs": 1796504400,
+    "depositUsdc": 50,
+    "createSig": "2DEpvgYM87H6bHYNjXHm2C7Ahh2PNhEQywAgNVQNh3zdftaHUmNzxHZN1tXEDj8HnCMAHSDimnGEjFX1e8PcRmuc",
+    "lpSig": "rJsyRPePNBzmVBduU5aAAdnw8YcR44pGkRz5P8MB2B1prjZ7GGsaKALVghTg3n8zwdbaTJDLJXcUwwrfdKNhByU"
+  }
+]

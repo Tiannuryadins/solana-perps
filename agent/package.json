@@ -1,0 +1,19 @@
+{
+  "name": "odds-agent",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Odds — AI market-maker + auto-resolver for PREDICT pm-AMM on Solana devnet (hackathon). Node CommonJS.",
+  "main": "agent.cjs",
+  "scripts": {
+    "start": "node agent.cjs",
+    "dry-run": "DRY_RUN=1 node agent.cjs",
+    "test": "node agent.test.cjs"
+  },
+  "dependencies": {
+    "@anchor-lang/core": "^1.0.0",
+    "@pm-amm/sdk": "0.2.0",
+    "@solana/spl-token": "^0.4.0",
+    "@solana/web3.js": "^1.98.0",
+    "undici": "^6.0.0"
+  }
+}

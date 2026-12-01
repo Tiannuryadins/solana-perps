@@ -1,0 +1,35 @@
+{
+  "startedAt": "2026-12-01T01:30:10.257Z",
+  "testMarketFound": {
+    "marketPda": "HpMYRUDRg7U7ouAhVs8RMxcD888pRAaz9qJStxqXBD1U",
+    "marketId": "124636020790379",
+    "endTs": 1796089018,
+    "resolved": false
+  },
+  "burner1Pubkey": "7xy68dauyX53xLzkhRoJXCF8oXZ7rhr4QWVtjKKMZ39p",
+  "burner2Pubkey": "DEJ7VDXacAy9dcxs8XizBPdd52xka4VmGNwhb62349jV",
+  "burner2Keyfile": "keys/e2e-burner.json (mode 600, git-ignored)",
+  "targetTestMarket": {
+    "marketPda": "HpMYRUDRg7U7ouAhVs8RMxcD888pRAaz9qJStxqXBD1U",
+    "marketId": "124636020790379",
+    "endTs": 1796089018,
+    "resolved": false
+  },
+  "burner2Funded": {
+    "sol": 0.1,
+    "usdc": 20,
+    "solSig": "n2a9CJB1Vd8act3PAC9GS2zJjCjiwSnAWwMqC4k2dMZHnLBkVbaBUeaEeGFEpvd2ySfqngGwULH1YigpjKucSei",
+    "usdcSig": "c1GrPqFJ1pBPNXrfxPCm4sbFDnuzJz1ih9RcwAKti5DizZ3PFXvSUzdnUUrGCL8U7AhX9a5WcPM2bYtng3Aq5JD"
+  },
+  "burner2BuyYes": {
+    "market": "HpMYRUDRg7U7ouAhVs8RMxcD888pRAaz9qJStxqXBD1U",
+    "marketId": "124636020790379",
+    "amountUsdc": 5,
+    "quoteYes": 4.900274586204539,
+    "minOutRaw": 4851271,
+    "sig": "4uuEeZPas1Ef6362aFMH3rH3qPhtGtcT35pDK1vVZUjtqgNvV9rSzk3MYTu7hKmfsQaBPSfUpBqgKKWBsGEESnmY",
+    "status": "finalized",
+    "yesBalanceAfter": 4.900224
+  },
+  "finishedAt": "2026-12-01T01:30:24.204Z"
+}
