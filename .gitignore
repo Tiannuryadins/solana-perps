@@ -1,0 +1,17 @@
+# Secrets & local-only files — NEVER commit these
+keys/
+**/devnet-wallet.json
+**/*.keypair.json
+.env
+.env.*
+!.env.example
+
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.vscode/
+*.log
